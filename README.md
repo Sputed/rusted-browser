@@ -6,4 +6,6 @@ Best used: Test Browser, not default!
 Steps to set up the browser:
 1. Install the latest release.
 2. Install the Evergreen Bootstrapper from Microsoft's WebView2 page.
-3. If givin a warning click More Info, and click Run Anyway
+3. If givin a warning click More Info, and click Run Anyway.
+
+Get Rust'd Browser Source if going to use the source code.
