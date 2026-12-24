@@ -1,4 +1,5 @@
 # Rust'd Browser
+
 [![Label](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/Sputed/rusted-browser)
 
 Steps to set up the browser:
