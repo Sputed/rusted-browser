@@ -2,6 +2,7 @@
 
 [![Label](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/Sputed/rusted-browser)
 
+Best used: Test Browser, not default!
 Steps to set up the browser:
 1. Install the latest release.
 2. Install the Evergreen Bootstrapper from Microsoft's WebView2 page.
