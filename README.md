@@ -9,3 +9,5 @@ Steps to set up the browser:
 3. If givin a warning click More Info, and click Run Anyway.
 
 Get Rust'd Browser Source if going to use the source code.
+
+But Rust'd Browser is a Microsoft WebView2 Loader in a Safari skin.
