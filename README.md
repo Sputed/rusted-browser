@@ -12,4 +12,4 @@ Steps to set up the browser:
 
 Get Rust'd Browser Source if going to use the source code.
 
-But Rust'd Browser is a Microsoft Edge in a Safari skin, thats fast, and light!
+But Rust'd Browser is a like Google Chrome in a Safari skin, thats fast, and light!
