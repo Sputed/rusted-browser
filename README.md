@@ -1,7 +1,6 @@
 # Rust'd Browser
 
-[![Label](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/Sputed/rusted-browser)
-[![Label](  https://img.shields.io/badge/Rust'd_Browser-8A2BE2)](https://discord.gg/jnrd3csfMn)
+# [![Label](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/Sputed/rusted-browser) [![Label](  https://img.shields.io/badge/Rust'd_Browser's_Discord_Server-8A2BE2)](https://discord.gg/jnrd3csfMn)
 
 Best used: Test Browser, not default!
 
