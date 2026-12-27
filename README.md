@@ -1,8 +1,6 @@
 # Rust’d Browser
 
-# [![Label](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/Sputed/rusted-browser) [![Label](  https://img.shields.io/badge/Rust'd_Browser's_Discord_Server-8A2BE2)](https://discord.gg/jnrd3csfMn)
-
-A small Windows web browser written in Rust, published by Sputed Inc. Version 0.1.6.
+A small Windows web browser written in Rust, published by Sputed Inc. Version 0.1.7.
 
 ## Install
 
@@ -30,6 +28,7 @@ Type a web address or search words in the address bar and press Enter. Use **+**
 | `rust://account` | Local account |
 | `rust://mods` | Web mods |
 | `rust://about` | Version and publisher |
+| `rust://3d` | 3D model viewer |
 
 ### 3. Choose a search engine
 
