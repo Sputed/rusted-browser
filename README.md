@@ -1,6 +1,7 @@
 # Rust’d Browser
 
-A small Windows web browser written in Rust, published by Sputed Inc. Version 0.1.7.
+A small Windows web browser written in Rust, published by Sputed Inc. Version 0.1.8.
+# Website: https://sputed.github.io/rusted-browser/
 
 ## Install
 
@@ -29,6 +30,9 @@ Type a web address or search words in the address bar and press Enter. Use **+**
 | `rust://mods` | Web mods |
 | `rust://about` | Version and publisher |
 | `rust://3d` | 3D model viewer |
+| `rust://sites` | Make your own `rustc://name` pages |
+| `rust://notes` | Notes |
+| `rust://offline` | No Wi-Fi page and game |
 
 ### 3. Choose a search engine
 
