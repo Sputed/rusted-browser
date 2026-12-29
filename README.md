@@ -1,6 +1,6 @@
 # Rust’d Browser
 
-[![Version](https://img.shields.io/badge/version-0.1.8-8a3d1f)](https://github.com/Sputed/rusted-browser/releases)
+[![Version](https://img.shields.io/badge/version-0.1.9-8a3d1f)](https://github.com/Sputed/rusted-browser/releases)
 [![Windows](https://img.shields.io/badge/platform-Windows%2064--bit-0078d4)](https://github.com/Sputed/rusted-browser/releases)
 [![Rust](https://img.shields.io/badge/built%20with-Rust-000000?logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![WebView2](https://img.shields.io/badge/engine-WebView2-0f7b6c)](https://developer.microsoft.com/microsoft-edge/webview2/)
