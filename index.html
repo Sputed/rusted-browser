@@ -1,7 +1,9 @@
 <!doctype html>
 <html lang="en">
+<head>
+<meta charset="utf-8">
 <meta name="google-site-verification" content="ODWHdR0n7wB-reURdKykRA4uSiQsB0cyjYAV5HzQu8s" />
-<head><meta charset="utf-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Rust’d Browser</title>
 <meta name="claude:search" content="Website for Rust’d Browser, a small Windows web browser written in Rust. It has a turning 3D rusty gear, a clickable address bar that explains the built-in rust:// pages, a feature tutorial and build instructions.">
@@ -113,7 +115,7 @@ const shots=[
  {t:'Restyle the web',d:'Add your own CSS to any site.',url:'rust://mods',head:'Web mods',rows:['Site: youtube.com','a { color: orange !important; }','Add mod'],r:[-.06,.4,0],z:.8,x:-.7,y:.1},
  {t:'Sidebar and tabs',d:'Apps and tools, one click away.',url:'rust://alltabs',head:'All tabs',rows:['Settings','Web mods','New tab'],side:1,r:[.1,.25,-.04],z:.76,x:1.1,y:.5},
  {t:'Extensions',d:'From the Chrome Web Store. Some won’t work.',url:'rust://extensions',head:'Extensions',rows:['Open the Chrome Web Store','Click Add to Rust’d','Restart the browser'],r:[-.15,-.25,.05],z:.85,x:-.3,y:.4},
- {t:'Get it for Windows',d:'Download from GitHub Releases below.',url:'rust://about',head:'Rust’d Browser',rows:['Version 0.1.8','Published by Sputed Inc.'],r:[0,0,0],z:1.12,x:0,y:0}];
+ {t:'Get it for Windows',d:'Download from GitHub Releases below.',url:'rust://about',head:'Rust’d Browser',rows:['Version 0.1.9','Published by Sputed Inc.'],r:[0,0,0],z:1.12,x:0,y:0}];
 function paint(g,s,typed){
  const W=g.canvas.width/1.6,H=g.canvas.height/1.6,slim=W<800,box=(x,y,w,ht,c,r=6)=>{g.fillStyle=c;g.beginPath();g.roundRect?g.roundRect(x,y,w,ht,r):g.rect(x,y,w,ht);g.fill()};
  const icon=(n,x,y,c)=>{g.save();g.translate(x,y);g.fillStyle=c;g.fill(new Path2D(ICON[n]));g.restore()};
@@ -223,15 +225,15 @@ function App(){
  return h(React.Fragment,null,h(Trailer),h('div',{className:'belt','aria-hidden':true},h('span',null,'Google · DuckDuckGo · Bing · Yahoo · Startpage · Kagi · Yandex · '.repeat(6))),h('main',null,
   h('div',{className:'hero'},h('div',null,
    h('img',{className:'mark',src:LOGO,alt:'Rust’d Browser compass logo'}),h('h1',null,'Rust’d Browser'),
-   h('p',null,'A small Windows web browser written in Rust, published by Sputed Inc. Version 0.1.8.'),
+   h('p',null,'A small Windows web browser written in Rust, published by Sputed Inc. Version 0.1.9.'),
    h('a',{className:'btn',href:REPO+'/releases',target:'_blank',rel:'noopener'},'Download for Windows'),
    h('a',{href:REPO,target:'_blank',rel:'noopener'},'View on GitHub')),h(Gear)),
   h('section',null,h('h2',null,'Try the built-in pages'),
    h('div',{className:'win'},h('div',{className:'bar','aria-label':url},url.slice(0,n),h('span',{className:'caret','aria-hidden':true},'|')),h('div',{className:'view','aria-live':'polite'},h('span',{key:p},pages[p][1]))),
    h('div',{className:'tabs'},pages.map((x,i)=>h('button',{key:i,'aria-pressed':i===p,onClick:()=>setP(i)},x[0]||'home')))),
   h('section',null,h('h2',null,'How to use it'),guide.map(x=>h('details',{key:x[0]},h('summary',null,x[0]),h('p',null,x[1])))),
-  h('section',null,h('h2',null,'Releases'),h('p',null,'Version 0.1.8 is the newest. Older versions are listed too.'),
-   h('div',{className:'tabs'},[8,7,6,5,4,3,2,1].map(v=>h('a',{key:v,className:'btn',href:REPO+'/releases/tag/v01'+v,target:'_blank',rel:'noopener'},'v0.1.'+v+(v===8?' (latest)':''))))),
+  h('section',null,h('h2',null,'Releases'),h('p',null,'Version 0.1.9 is the newest. Older versions are listed too.'),
+   h('div',{className:'tabs'},[9,8,7,6,5,4,3,2,1].map(v=>h('a',{key:v,className:'btn',href:REPO+'/releases/tag/v01'+v,target:'_blank',rel:'noopener'},'v0.1.'+v+(v===9?' (latest)':''))))),
   h('section',null,h('h2',null,'Install'),
    h('p',null,'You need the ',h('a',{href:'https://developer.microsoft.com/microsoft-edge/webview2/',target:'_blank',rel:'noopener'},'Microsoft Edge WebView2 Runtime'),'. Download the .exe from Releases and double-click it. It isn’t code-signed, so Windows may show a warning. Run it only if you trust where it came from.'),
    h('p',null,'To build from source, install Rust and MinGW-w64 (gcc and windres), then run this in PowerShell from the project folder:'),
