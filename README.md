@@ -1,6 +1,6 @@
 # Rust’d Browser
 
-[![Version](https://img.shields.io/badge/version-0.1.9-8a3d1f)](https://github.com/Sputed/rusted-browser/releases)
+[![Version](https://img.shields.io/badge/version-0.2.0-8a3d1f)](https://github.com/Sputed/rusted-browser/releases)
 [![Windows](https://img.shields.io/badge/platform-Windows%2064--bit-0078d4)](https://github.com/Sputed/rusted-browser/releases)
 [![Rust](https://img.shields.io/badge/built%20with-Rust-000000?logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![WebView2](https://img.shields.io/badge/engine-WebView2-0f7b6c)](https://developer.microsoft.com/microsoft-edge/webview2/)
@@ -8,7 +8,7 @@
 [![Website](https://img.shields.io/badge/website-online-brightgreen)](https://sputed.github.io/rusted-browser/)
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/Kv9yhkYPnn)
 
-A small Windows web browser written in Rust, published by Sputed Inc. Version 0.1.8.
+A small Windows web browser written in Rust, published by Sputed Inc. Version 0.2.0.
 
 Website: <https://sputed.github.io/rusted-browser/>
 
@@ -87,6 +87,17 @@ The owner’s PC acts as the server. It shares only the search engine and web mo
 4. Check the new mods in `rust://mods`, then turn on the ones you want.
 
 The connection isn’t encrypted, so use it only on a home network you trust. The server turns off when the browser closes.
+
+## Keyboard shortcuts
+
+| Keys | Action |
+|---|---|
+| Ctrl+T / Ctrl+W | New tab / close tab |
+| Ctrl+Shift+T | Reopen closed tab |
+| Ctrl+Tab | Next tab |
+| Ctrl+L | Address bar |
+| Ctrl+H / Ctrl+J | History / downloads |
+| Ctrl+D | Bookmark page |
 
 ## Your data
 
