@@ -7,6 +7,7 @@
 [![Downloads](https://img.shields.io/github/downloads/Sputed/rusted-browser/total)](https://github.com/Sputed/rusted-browser/releases)
 [![Website](https://img.shields.io/badge/website-online-brightgreen)](https://sputed.github.io/rusted-browser/)
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/Kv9yhkYPnn)
+[![License](https://img.shields.io/badge/License-MIT-blue)](https://github.com/Sputed/rusted-browser/blob/main/LICENSE)
 
 A small Windows web browser written in Rust, published by Sputed Inc. Version 0.2.0.
 
