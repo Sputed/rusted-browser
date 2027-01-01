@@ -9,7 +9,9 @@
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/Kv9yhkYPnn)
 [![License](https://img.shields.io/badge/License-MIT-blue)](https://github.com/Sputed/rusted-browser/blob/main/LICENSE)
 
-(A small issue, in Rust://about it tells the version is v0. 2. 0, when it's v0. 2. 1! In v0. 2. 1 Tag: v021)
+https://github.com/Sputed/rusted-browser-oauth-system Is the OAuth made for Python Apps
+
+(A small issue, in Rust://about it tells the version is v0. 2. 0, when it's v0. 2. 1! In v0. 2. 1 Tag: v021
 
 A small Windows web browser written in Rust, published by Sputed Inc. Version 0.2.2.
 
