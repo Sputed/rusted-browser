@@ -1,5 +1,7 @@
 # Rust’d Browser
 
+https://github.com/Sputed/rusted-browser-oauth-system Is the OAuth made for Python Apps
+
 [![Version](https://img.shields.io/badge/version-0.2.2-8a3d1f)](https://github.com/Sputed/rusted-browser/releases)
 [![Windows](https://img.shields.io/badge/platform-Windows%2064--bit-0078d4)](https://github.com/Sputed/rusted-browser/releases)
 [![Rust](https://img.shields.io/badge/built%20with-Rust-000000?logo=rust&logoColor=white)](https://www.rust-lang.org/)
@@ -8,8 +10,6 @@
 [![Website](https://img.shields.io/badge/website-online-brightgreen)](https://sputed.github.io/rusted-browser/)
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/Kv9yhkYPnn)
 [![License](https://img.shields.io/badge/License-MIT-blue)](https://github.com/Sputed/rusted-browser/blob/main/LICENSE)
-
-# https://github.com/Sputed/rusted-browser-oauth-system Is the OAuth made for Python Apps
 
 (A small issue, in Rust://about it tells the version is v0. 2. 0, when it's v0. 2. 1! In v0. 2. 1 Tag: v021
 
