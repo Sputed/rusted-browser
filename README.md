@@ -1,6 +1,6 @@
 # Rust’d Browser
 
-[![Version](https://img.shields.io/badge/version-0.2.1-8a3d1f)](https://github.com/Sputed/rusted-browser/releases)
+[![Version](https://img.shields.io/badge/version-0.2.2-8a3d1f)](https://github.com/Sputed/rusted-browser/releases)
 [![Windows](https://img.shields.io/badge/platform-Windows%2064--bit-0078d4)](https://github.com/Sputed/rusted-browser/releases)
 [![Rust](https://img.shields.io/badge/built%20with-Rust-000000?logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![WebView2](https://img.shields.io/badge/engine-WebView2-0f7b6c)](https://developer.microsoft.com/microsoft-edge/webview2/)
@@ -9,11 +9,9 @@
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/Kv9yhkYPnn)
 [![License](https://img.shields.io/badge/License-MIT-blue)](https://github.com/Sputed/rusted-browser/blob/main/LICENSE)
 
-(A small issue, in Rust://about it tells the version is v0. 2. 0, when it's v0. 2. 1!)
+(A small issue, in Rust://about it tells the version is v0. 2. 0, when it's v0. 2. 1! In v0. 2. 1 Tag: v021)
 
-A small Windows web browser written in Rust, published by Sputed Inc. Version 0.2.0.
-
-Website: <https://sputed.github.io/rusted-browser/>
+A small Windows web browser written in Rust, published by Sputed Inc. Version 0.2.2.
 
 ## Install
 
@@ -45,6 +43,7 @@ Type a web address or search words in the address bar and press Enter. Use **+**
 | `rust://sites` | Make your own `rustc://name` pages |
 | `rust://notes` | Notes |
 | `rust://bookmarks` | Bookmarks |
+| `rust://apps` | Connected apps |
 | `rust://ai` | Gemini chat, using your own API key |
 | `rust://offline` | No Wi-Fi page and game |
 
@@ -102,6 +101,7 @@ The connection isn’t encrypted, so use it only on a home network you trust. Th
 | Ctrl+L | Address bar |
 | Ctrl+H / Ctrl+J | History / downloads |
 | Ctrl+D | Bookmark page |
+| Ctrl+O | Open a file |
 
 ## Your data
 
