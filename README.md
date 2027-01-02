@@ -1,19 +1,18 @@
 # Rust’d Browser
 
-https://github.com/Sputed/rusted-browser-oauth-system Is the OAuth made for Python Apps
-
-[![Version](https://img.shields.io/badge/version-0.2.2-8a3d1f)](https://github.com/Sputed/rusted-browser/releases)
+[![Version](https://img.shields.io/badge/version-0.2.4-8a3d1f)](https://github.com/Sputed/rusted-browser/releases)
 [![Windows](https://img.shields.io/badge/platform-Windows%2064--bit-0078d4)](https://github.com/Sputed/rusted-browser/releases)
 [![Rust](https://img.shields.io/badge/built%20with-Rust-000000?logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![WebView2](https://img.shields.io/badge/engine-WebView2-0f7b6c)](https://developer.microsoft.com/microsoft-edge/webview2/)
 [![Downloads](https://img.shields.io/github/downloads/Sputed/rusted-browser/total)](https://github.com/Sputed/rusted-browser/releases)
-[![Website](https://img.shields.io/badge/website-online-brightgreen)](https://sputed.github.io/rusted-browser/)
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/Kv9yhkYPnn)
 [![License](https://img.shields.io/badge/License-MIT-blue)](https://github.com/Sputed/rusted-browser/blob/main/LICENSE)
 
 (A small issue, in Rust://about it tells the version is v0. 2. 0, when it's v0. 2. 1! In v0. 2. 1 Tag: v021
 
-A small Windows web browser written in Rust, published by Sputed Inc. Version 0.2.2.
+A small Windows web browser written in Rust, published by Sputed Inc. Version 0.2.4.
+
+Website: <https://sputed.github.io/rusted-browser/>
 
 ## Install
 
@@ -105,6 +104,26 @@ The connection isn’t encrypted, so use it only on a home network you trust. Th
 | Ctrl+D | Bookmark page |
 | Ctrl+O | Open a file |
 
+## Rust’d OAuth
+
+Apps on the same PC can use “Sign in with Rust’d”. Turn it on in `rust://settings` and sign in at `rust://account`. It is off each time the browser starts.
+
+It is OAuth 2.0 authorization code flow with PKCE (`S256`). No client secret or registration is needed.
+
+| Endpoint | Use |
+|---|---|
+| `GET http://127.0.0.1:8643/authorize` | `response_type=code`, `client_id`, `redirect_uri`, `state`, `code_challenge`, `code_challenge_method=S256` |
+| `POST http://127.0.0.1:8643/token` | `grant_type=authorization_code`, `client_id`, `code`, `redirect_uri`, `code_verifier` |
+| `GET http://127.0.0.1:8643/userinfo` | Header `Authorization: Bearer <access_token>` |
+
+Python apps can use the ready-made kit: put `rustd_signin.py` beside your code, then call `sign_in("Your App")`.
+
+`redirect_uri` must be `http://127.0.0.1:<port>/...` or `http://localhost:<port>/...`. Your app must check that `state` matches. Email addresses are not verified, and this is not OpenID Connect.
+
+## Music
+
+“First take” © One Xavier Perlado. Owned by Sputed Inc.
+
 ## Your data
 
 Data is stored in `%LOCALAPPDATA%\Rustd Browser`. History is saved by default and isn’t encrypted. You can turn it off in Settings and clear it in History.
@@ -126,3 +145,4 @@ The program is created at `target\x86_64-pc-windows-gnu\release\rustd-browser.ex
 - **The browser won’t start:** install WebView2 Runtime and read the error message.
 - **An extension doesn’t appear:** restart the browser.
 - **A Server Profile fails:** check that both PCs are on the same network, the server is on and the code is current.
+
